@@ -6,8 +6,8 @@
 | -------- | ------------ |
 | English | [csutorasa](https://github.com/csutorasa) |
 | Hungarian | [csutorasa](https://github.com/csutorasa) |
-| [Spanish](https://github.com/csutorasa/XOutput/wiki/Translation_Spanish) | [alfrix](https://github.com/alfrix) |
 | [Russian](https://github.com/csutorasa/XOutput/wiki/Translation_Russian) | [ardor97](https://github.com/ardor97) |
+| [Spanish](https://github.com/csutorasa/XOutput/wiki/Translation_Spanish) | [alfrix](https://github.com/alfrix) |
 
 ## Adding or modifying a language
 
