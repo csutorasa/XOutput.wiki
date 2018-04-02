@@ -7,3 +7,6 @@ Spanish missing translations:
 | ForceFeedbackMapped | Force feedback is mapped automatically. |
 | ForceFeedbackUnsupported | Force feedback is not supported. |
 | ForceFeedbackVigemOnly | Force feedback is only working with ViGEm installed. |
+| ToolsMenu | Tools |
+| SettingsMenu | Settings |
+| CloseToTray | Close application to tray bar |
