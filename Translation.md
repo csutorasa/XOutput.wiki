@@ -4,11 +4,11 @@
 
 | Language | Contributors |
 | -------- | ------------ |
+| [Brazilian Portuguese](https://github.com/csutorasa/XOutput/wiki/Translation-Brazilian-Portuguese) | [brunibunny](https://github.com/brunibunny) |
 | English | [csutorasa](https://github.com/csutorasa) |
 | Hungarian | [csutorasa](https://github.com/csutorasa) |
 | [Russian](https://github.com/csutorasa/XOutput/wiki/Translation-Russian) | [ardor97](https://github.com/ardor97) |
 | [Spanish](https://github.com/csutorasa/XOutput/wiki/Translation-Spanish) | [alfrix](https://github.com/alfrix) |
-| [Brazilian Portuguese](https://github.com/csutorasa/XOutput/wiki/Translation-Brazilian-Portuguese) | [brunibunny](https://github.com/brunibunny) |
 
 ## Adding or modifying a language
 
