@@ -10,8 +10,6 @@
 - Minimize to try and silent start
 - Multiple inputs can be combined into one controller
 
-Both
-
 ## 3.x
 
 **supported**
