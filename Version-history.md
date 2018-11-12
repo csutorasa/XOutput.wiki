@@ -1,5 +1,7 @@
 # Version history
 
+Development is on hold till 2019.01.01. Please be patient, I will continue to work on this project.
+
 ## 4.x
 
 **upcoming release**
