@@ -7,6 +7,7 @@
 | [Brazilian Portuguese](https://github.com/csutorasa/XOutput/wiki/Translation-Brazilian-Portuguese) | [brunibunny](https://github.com/brunibunny) |
 | English | [csutorasa](https://github.com/csutorasa) |
 | [German](https://github.com/csutorasa/XOutput/wiki/Translation-German) | [serJOOga](https://github.com/serJOOga) |
+| Greek | [Laximas](https://github.com/Laximas) |
 | Hungarian | [csutorasa](https://github.com/csutorasa) |
 | [Russian](https://github.com/csutorasa/XOutput/wiki/Translation-Russian) | [ardor97](https://github.com/ardor97) |
 | Simplified Chinese | [ymdzq](https://github.com/ymdzq) |
