@@ -20,8 +20,8 @@ If you would like to use XOutput on your language, you can translate it.
 Please follow the steps below:
 
 - Fork the repository.
-- Add or modify the [language json files](https://github.com/csutorasa/XOutput/blob/master/XOutput/Resources/) files.
+- Add or modify the [language json files](https://github.com/csutorasa/XOutput/blob/master/XOutput/Resources/Lanugages/) files.
 - If you create a new language file the English file can be copied and translated.
-- Create a pull request.
+- Create a pull request or send me the file.
 
 
